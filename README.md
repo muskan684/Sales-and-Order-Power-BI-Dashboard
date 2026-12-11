@@ -14,3 +14,4 @@ The primary purpose of this dashboard is to replace static spreadsheet reporting
 •	Time-Series Trend Analysis: Line and combo charts displaying [monthly/quarterly] growth trajectories and seasonal patterns.
 •	Category & Regional Breakdowns: Bar, column, and map/treemap visuals highlighting top and bottom performers across [categories and locations].
 •	Drill-Through & Custom Tooltips: Interactive hover tooltips and drill-down hierarchies providing granular visibility from summary levels down to individual records.
+## Screenshot/Demo
