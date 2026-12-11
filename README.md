@@ -15,3 +15,4 @@ The primary purpose of this dashboard is to replace static spreadsheet reporting
 •	Category & Regional Breakdowns: Bar, column, and map/treemap visuals highlighting top and bottom performers across [categories and locations].
 •	Drill-Through & Custom Tooltips: Interactive hover tooltips and drill-down hierarchies providing granular visibility from summary levels down to individual records.
 ## Screenshot/Demo
+ Example: https://github.com/muskan684/Sales-and-Order-Power-BI-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png
